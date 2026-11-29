@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us – TikSavePro</title>
+  <meta name="description" content="Contact the TikSavePro team for support, feedback, business inquiries or copyright concerns.">
+  <link rel="canonical" href="https://tiksavepro.online/contact.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .contact-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin: 18px 0; text-align: center; }
+    .contact-card .email { font-size: 1.2rem; font-weight: 700; display: block; margin: 8px 0 14px; overflow-wrap: anywhere; }
+    .topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 10px; }
+    .topics .card p { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="logo"><span class="logo-mark">▶</span> TikSave<span>Pro</span></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Contact Us</h1>
+    <p>We are happy to help. Send us an email and we will reply as soon as possible, usually within 1–2 business days.</p>
+
+    <div class="contact-card">
+      <p>Email us at</p>
+      <a class="email" href="mailto:support@tiksavepro.online">support@tiksavepro.online</a>
+      <a class="btn primary" href="mailto:support@tiksavepro.online?subject=TikSavePro%20Support">Send Email</a>
+    </div>
+
+    <h2>What can we help with?</h2>
+    <div class="topics">
+      <div class="card"><h3>Download problems</h3><p>Include the TikTok link and the device or browser you are using.</p></div>
+      <div class="card"><h3>Feedback &amp; ideas</h3><p>Tell us what we can improve or what feature you want next.</p></div>
+      <div class="card"><h3>Business &amp; ads</h3><p>For partnerships or advertising, mention your company name.</p></div>
+      <div class="card"><h3>Copyright concerns</h3><p>Rights holders can email us with the content link and proof of ownership.</p></div>
+    </div>
+
+    <h2>Before you write</h2>
+    <p>Many common questions are answered in our <a href="/#faq">FAQ</a>. Remember that only public TikTok videos can be downloaded.</p>
+  </main>
+
+  <footer class="footer">
+    <p><a href="/">Home</a> · <a href="about.html">About Us</a> · <a href="contact.html">Contact Us</a> · <a href="terms.html">Terms &amp; Disclaimer</a> · <a href="privacy.html">Privacy Policy</a></p>
+    <p>© <span id="year">2026</span> TikSavePro</p>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
